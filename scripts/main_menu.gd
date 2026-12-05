@@ -4,7 +4,7 @@ extends Control
 func _on_cargo_button_pressed() -> void:
 	GlobalSceneManager.load_cargo_loading({})
 
-
+# drfit race
 func _on_drift_button_pressed() -> void:
 	GlobalSceneManager.load_race({
 		"track_number": 1,
@@ -14,7 +14,7 @@ func _on_drift_button_pressed() -> void:
 		"number_of_laps" : 2
 	})
 
-
+# f1 race
 func _on_race_button_pressed() -> void:
 	GlobalSceneManager.load_race({
 		"track_number": 3,
@@ -24,7 +24,7 @@ func _on_race_button_pressed() -> void:
 		"number_of_laps" : 2
 	})
 
-
+# terrain race
 func _on_terrain_button_pressed() -> void:
 	GlobalSceneManager.load_race({
 		"track_number": 2,
@@ -34,7 +34,7 @@ func _on_terrain_button_pressed() -> void:
 		"number_of_laps" : 3
 	})
 
-
+# dounhill race
 func _on_downhill_pressed() -> void:
 	GlobalSceneManager.load_race({
 		"track_number": 4,
