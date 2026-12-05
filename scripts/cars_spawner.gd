@@ -156,6 +156,6 @@ func get_engine_force_modifiers(car_type: int) -> Array[float]:
 		3:
 			return [0.75, 0.9]
 		4:
-			return [0.85, 1.0]
+			return [0.9, 1.2]
 		_:
 			return [0.9, 1.05]

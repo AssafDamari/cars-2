@@ -27,6 +27,11 @@ extends Node3D
 ## Effect: Higher values create faster acceleration and a higher top climbing speed.
 @export var engine_force_fwd: float = 2000.0
 
+## NPC top speed as a fraction of the car's max_speed.
+## Effect: Without this the NPCs keep accelerating past the player's max_speed,
+## which makes them impossible to catch. 0.9 keeps them just below the player.
+@export_range(0.5, 1.0, 0.01) var max_speed_factor: float = 0.9
+
 ## Proportional gain for steering (PD Controller).
 ## Effect: Dictates how hard the car tries to steer toward the error. 
 ## Higher values = aggressive turning and tighter correction; Too high = side-to-side wobbling.
@@ -120,8 +125,9 @@ func _apply_random_variation() -> void:
 	# Randomize lateral position (lane)
 	individual_lane_offset = randf_range(-max_lane_offset, max_lane_offset)
 	
-	# Randomize driving style (creates fast/slow cars and aggressive/lazy turners)
-	personality_speed_mod = randf_range(0.9, 1.1)
+	# Randomize driving style (creates fast/slow cars and aggressive/lazy turners).
+	# Keep this at or below 1.0 so no NPC is faster than its engine_force modifier.
+	personality_speed_mod = randf_range(0.88, 1.0)
 	steer_p *= randf_range(0.8, 1.2)
 	min_look_ahead *= randf_range(0.8, 1.2)
 
@@ -246,7 +252,13 @@ func _drive_towards(local_target: Vector3, delta: float) -> void:
 	vehicle.steering = lerp(vehicle.steering, clamp(target_steering, -0.6, 0.6), 10 * delta)
 
 	# Throttle Logic
-	vehicle.engine_force = engine_force_fwd
+	# VehicleBody3D has no built-in top speed. This runs after Car's own clamp,
+	# so without an explicit cap here the NPC keeps accelerating for the whole
+	# race and leaves the (max_speed-limited) player behind. Fade the force out
+	# near this NPC's cap, and respect the off-road penalty too.
+	var top_speed: float = vehicle.max_speed * max_speed_factor * personality_speed_mod
+	var speed_fade: float = clampf((top_speed - vehicle.current_speed) / maxf(top_speed * 0.1, 0.1), 0.0, 1.0)
+	vehicle.engine_force = engine_force_fwd * vehicle.engine_force_modifier * speed_fade
 
 
 func _on_collision_sensor_entered(body: Node3D) -> void:
