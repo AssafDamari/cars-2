@@ -5,8 +5,8 @@
 
 [node name="car_1_body_model" unique_id=1904138425 instance=ExtResource("1_4tfbu")]
 
-[node name="Cube" parent="." index="0" unique_id=2058231101]
+[node name="Cube" parent="." index="0" unique_id=128241712]
 surface_material_override/0 = ExtResource("2_8vo66")
 
-[node name="Cube_001" parent="." index="1" unique_id=808208190]
+[node name="Cube_001" parent="." index="1" unique_id=736482965]
 surface_material_override/0 = ExtResource("2_8vo66")

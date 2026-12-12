@@ -5,9 +5,9 @@
 
 [node name="car_muscle_2_body_model" unique_id=130362429 instance=ExtResource("1_60c6f")]
 
-[node name="Cube_001" parent="." index="0" unique_id=856525621]
+[node name="Cube_001" parent="." index="0" unique_id=450141735]
 layers = 2
 surface_material_override/0 = ExtResource("2_7k8fh")
 
-[node name="Cube_002" parent="." index="1" unique_id=1497957473]
+[node name="Cube_002" parent="." index="1" unique_id=260472033]
 surface_material_override/0 = ExtResource("2_7k8fh")

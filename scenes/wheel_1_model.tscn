@@ -5,5 +5,5 @@
 
 [node name="wheel1_model" unique_id=1460260939 instance=ExtResource("1_3k1be")]
 
-[node name="Cylinder" parent="." index="0" unique_id=1923413340]
+[node name="Cylinder" parent="." index="0" unique_id=1684696759]
 surface_material_override/0 = ExtResource("2_tp641")

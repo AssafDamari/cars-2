@@ -5,5 +5,5 @@
 
 [node name="cart_1_body" unique_id=885680739 instance=ExtResource("1_ctbdy")]
 
-[node name="CartBody" parent="." index="0" unique_id=1365453167]
+[node name="CartBody" parent="." index="0" unique_id=458661156]
 surface_material_override/0 = ExtResource("2_ctmat")

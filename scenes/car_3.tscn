@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://ctxv6h7gl70sr" path="res://scenes/wheel.tscn" id="2_s3xki"]
 [ext_resource type="Texture2D" uid="uid://b05ppmxi0l8xa" path="res://textures/decal1.png" id="4_x1m1d"]
 [ext_resource type="Material" uid="uid://b61e2vikqmcwc" path="res://materials/red_light.tres" id="6_l7ey8"]
-[ext_resource type="Resource" path="res://resources/handling/terrain.tres" id="handling_profile"]
+[ext_resource type="Resource" uid="uid://boyagpksh0m2f" path="res://resources/handling/terrain.tres" id="handling_profile"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_t1egs"]
 friction = 0.8

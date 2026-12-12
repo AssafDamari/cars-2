@@ -5,5 +5,5 @@
 
 [node name="flag" unique_id=259824515 instance=ExtResource("1_32e5v")]
 
-[node name="Icosphere" parent="." index="0" unique_id=741078664]
+[node name="Icosphere" parent="." index="0" unique_id=950300070]
 surface_material_override/0 = ExtResource("2_q38m2")

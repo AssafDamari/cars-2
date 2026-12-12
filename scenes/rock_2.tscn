@@ -5,5 +5,5 @@
 
 [node name="rock2" unique_id=292722943 instance=ExtResource("1_dco6i")]
 
-[node name="Cylinder" parent="." index="0" unique_id=1085954381]
+[node name="Cylinder" parent="." index="0" unique_id=9698798]
 surface_material_override/0 = ExtResource("2_hmj1u")
