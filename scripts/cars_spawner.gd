@@ -3,11 +3,12 @@ extends Node3D
 
 var distance_between_cars: float = 10.0
 
-## Skid marks rebuild and re-upload a mesh a few times per second per car, which
-## makes them the most expensive per-car effect. NPC trails are almost never on
-## screen, so only the player gets one by default. Enable to restore the old
-## behaviour of every car leaving marks.
-@export var npc_skid_marks: bool = false
+## Skid marks use Trail3D and only emit while their car is near the active
+## camera (see SkidMarks3D.max_render_distance), so NPCs leave marks when they
+## are close and stop when they fall behind. NPC trails use a shorter lifetime
+## and radius to keep the per-frame cost down. Disable to make only the player
+## car leave marks.
+@export var npc_skid_marks: bool = true
 
 var colors: Array[Color] = [
 		Color.from_rgba8(141, 6, 6),
@@ -105,7 +106,16 @@ func spawn_cars(number_of_cars: int, car_type: int, track: Track, engine_force_b
 		
 		# Add components as child nodes
 		if i == 0 or npc_skid_marks:
-			car.add_child(skid_marks_scene.instantiate())
+			var marks: SkidMarks3D = skid_marks_scene.instantiate() as SkidMarks3D
+			if i != 0:
+				# Nearby NPCs get a cheaper version: shorter, slightly narrower
+				# trails that stop emitting well before a full-quality player trail.
+				marks.trail_lifetime = 0.9
+				marks.min_section_length = 0.25
+				marks.trail_width = 0.30
+				marks.max_render_distance = 35.0
+				marks.render_distance_hysteresis = 8.0
+			car.add_child(marks)
 		car.add_child(offroad_mod_scene.instantiate())
 		
 		# The first car is the Player car, others are NPC cars

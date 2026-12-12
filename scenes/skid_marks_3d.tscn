@@ -1,18 +1,30 @@
 [gd_scene format=3 uid="uid://c8elfxgitkeaa"]
 
 [ext_resource type="Script" uid="uid://bqqbb60id56ti" path="res://scripts/skid_marks_3d.gd" id="1_gnonc"]
-[ext_resource type="Material" uid="uid://dktpviw6pfaxw" path="res://materials/skid_marks.tres" id="2_skidmat"]
+
+[sub_resource type="Curve" id="Curve_skid"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.8, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.2), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_fade"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.9, 1, 1, 1, 0)
 
 [node name="SkidMarks3D" type="Node3D" unique_id=2080819160]
 script = ExtResource("1_gnonc")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=980380943]
+[node name="Left" type="Trail3D" parent="." unique_id=84014844]
 top_level = true
-material_override = ExtResource("2_skidmat")
 cast_shadow = 0
+emitting = false
+width_curve = SubResource("Curve_skid")
+color = Color(0.12, 0.12, 0.12, 0.7)
+color_gradient = SubResource("Gradient_fade")
 
-[node name="Left" type="Node3D" parent="." unique_id=84014844]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8631748, 0.19591844, 1.3018036)
-
-[node name="Right" type="Node3D" parent="." unique_id=1148860489]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8579297, 0.19591844, 1.3018036)
+[node name="Right" type="Trail3D" parent="." unique_id=1148860489]
+top_level = true
+cast_shadow = 0
+emitting = false
+width_curve = SubResource("Curve_skid")
+color = Color(0.12, 0.12, 0.12, 0.7)
+color_gradient = SubResource("Gradient_fade")
