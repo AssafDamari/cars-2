@@ -1,6 +1,6 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://blr1fjo4dturq"]
 
-[ext_resource type="Script" path="res://scripts/lap_label.gd" id="1_lap_label_script"]
+[ext_resource type="Script" uid="uid://bbbrt06ly6f3a" path="res://scripts/lap_label.gd" id="1_lap_label_script"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lap"]
 font_size = 36
@@ -8,7 +8,7 @@ font_color = Color(0.40515652, 1, 0.9975185, 1)
 outline_size = 8
 outline_color = Color(0, 0, 0, 1)
 
-[node name="LapLabel" type="Label"]
+[node name="LapLabel" type="Label" unique_id=176331470]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5

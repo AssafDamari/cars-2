@@ -5,14 +5,14 @@
 
 [node name="mountains_edge" unique_id=1114277047 instance=ExtResource("1_iqc1h")]
 
-[node name="Plane_001" parent="." index="1" unique_id=629506421]
+[node name="Plane_001" parent="." index="1" unique_id=1578332554]
 surface_material_override/0 = ExtResource("2_ye5nh")
 
-[node name="Plane_002" parent="." index="2" unique_id=617351394]
+[node name="Plane_002" parent="." index="2" unique_id=2135250892]
 surface_material_override/0 = ExtResource("2_ye5nh")
 
-[node name="Plane_003" parent="." index="3" unique_id=597222124]
+[node name="Plane_003" parent="." index="3" unique_id=374255204]
 surface_material_override/0 = ExtResource("2_ye5nh")
 
-[node name="Plane_004" parent="." index="4" unique_id=1407425737]
+[node name="Plane_004" parent="." index="4" unique_id=2023327931]
 surface_material_override/0 = ExtResource("2_ye5nh")

@@ -11,7 +11,7 @@ size = Vector3(0.71875, 12.443115, 1)
 
 [node name="ramp" unique_id=26146698 groups=["TRACK"] instance=ExtResource("1_0b1uk")]
 
-[node name="Cube_001" parent="." index="0" unique_id=1102746323]
+[node name="Cube_001" parent="." index="0" unique_id=1908141165]
 surface_material_override/0 = ExtResource("2_l6boi")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1039422069 groups=["TRACK"]]

@@ -8,7 +8,7 @@ points = PackedVector3Array(3.4995642, 0.07268667, -3.9279356, 0.9884906, 0.0726
 
 [node name="mount" unique_id=835166929 instance=ExtResource("1_gkduu")]
 
-[node name="Cube" parent="." index="0" unique_id=1649496468]
+[node name="Cube" parent="." index="0" unique_id=1158960121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.09611648, 0)
 surface_material_override/0 = ExtResource("2_247ni")
 

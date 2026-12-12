@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dv2mrwg84y6a0"]
 
-[ext_resource type="PackedScene" uid="uid://bq3m7k9x2v4nc" path="res://models/cart_1_body.blend" id="1_ctbdy"]
+[ext_resource type="PackedScene" uid="uid://bq3m7lax2v4nc" path="res://models/cart_1_body.blend" id="1_ctbdy"]
 [ext_resource type="Material" uid="uid://yrfkyjoaqh37" path="res://materials/standard_material_3d.tres" id="2_ctmat"]
 
-[node name="cart_1_body" instance=ExtResource("1_ctbdy")]
+[node name="cart_1_body" unique_id=885680739 instance=ExtResource("1_ctbdy")]
 
-[node name="CartBody" parent="." index="0"]
+[node name="CartBody" parent="." index="0" unique_id=1365453167]
 surface_material_override/0 = ExtResource("2_ctmat")

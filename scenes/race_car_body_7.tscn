@@ -5,9 +5,9 @@
 
 [node name="race_car_body_7" unique_id=845657373 instance=ExtResource("1_80umb")]
 
-[node name="Cube" parent="." index="0" unique_id=2060533978]
+[node name="Cube" parent="." index="0" unique_id=1804979134]
 layers = 2
 surface_material_override/0 = ExtResource("2_c3xvs")
 
-[node name="Cube_001" parent="." index="1" unique_id=788254019]
+[node name="Cube_001" parent="." index="1" unique_id=871809209]
 surface_material_override/0 = ExtResource("2_c3xvs")

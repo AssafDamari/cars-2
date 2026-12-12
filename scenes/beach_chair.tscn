@@ -5,5 +5,5 @@
 
 [node name="beach_chair" unique_id=686058040 instance=ExtResource("1_s5rb8")]
 
-[node name="Cube" parent="." index="0" unique_id=21720082]
+[node name="Cube" parent="." index="0" unique_id=1798489685]
 surface_material_override/0 = ExtResource("2_mqf0c")

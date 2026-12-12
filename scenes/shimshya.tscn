@@ -5,5 +5,5 @@
 
 [node name="shimshya" unique_id=1936105955 instance=ExtResource("1_wg5o0")]
 
-[node name="Cube" parent="." index="0" unique_id=1874246505]
+[node name="Cube" parent="." index="0" unique_id=574047292]
 surface_material_override/0 = ExtResource("2_gtsmw")

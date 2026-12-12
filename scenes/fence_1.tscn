@@ -12,7 +12,7 @@ size = Vector3(0.1262207, 1.7561035, 6.696411)
 
 [node name="fence1" unique_id=1495965492 instance=ExtResource("1_jp1x4")]
 
-[node name="Cube" parent="." index="0" unique_id=739829863]
+[node name="Cube" parent="." index="0" unique_id=506069567]
 surface_material_override/0 = SubResource("StandardMaterial3D_kimmt")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1491607722]

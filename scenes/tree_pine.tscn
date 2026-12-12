@@ -5,10 +5,10 @@
 
 [node name="tree_pine" unique_id=1148357556 instance=ExtResource("1_h0rmh")]
 
-[node name="Cylinder" parent="." index="0" unique_id=1465756161]
+[node name="Cylinder" parent="." index="0" unique_id=1983647552]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0.9984601, 0)
 surface_material_override/0 = ExtResource("2_of5mq")
 
-[node name="Cylinder_001" parent="." index="1" unique_id=699894744]
+[node name="Cylinder_001" parent="." index="1" unique_id=346544746]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0.9984601, 0)
 surface_material_override/0 = ExtResource("2_of5mq")

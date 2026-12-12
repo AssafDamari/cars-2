@@ -62,7 +62,6 @@ color = Color(0.16584054, 0.15587628, 0.15587655, 1)
 
 [node name="PlayerController" parent="Car1" unique_id=193088310 instance=ExtResource("5_ya4ey")]
 engine_force_fwd = 1000.0
-steering_limit = 0.3
 
 [node name="CargoLoader" parent="Car1" unique_id=1528885774 instance=ExtResource("6_eb6dy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0.7)
